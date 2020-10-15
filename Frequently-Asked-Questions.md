@@ -1,0 +1,80 @@
+# DisTube Frequently Asked Questions
+Open an issue or contact [DisTube Support Server](https://discord.gg/feaDd9h) if this doesn't help you solve your problem.
+
+<details>
+<summary><strong>FFmpeg/avconv not found</strong></summary>
+
+> Do NOT install `FFmpeg` package. Uninstall it if installed.
+
+You need to install FFmpeg first.
+
+Solution 1: Install FFmpeg on Windows - Linux (Ubuntu, Mint,...)
+
+Solution 2: Install `ffmpeg-static` package
+
+```
+npm install ffmpeg-static
+```
+</details>
+
+<details>
+<summary><strong>RangeError: Source is too large</strong></summary>
+
+It caused by using `opusscript` package.
+
+**Solution**: Uninstall it and install `@discordjs/opus` package.
+
+```
+npm uninstall opusscript
+npm install @discordjs/opus
+```
+</details>
+
+<details>
+<summary><strong>Error: Status code: 429</strong></summary>
+
+It caused by requesting YouTube videos too fast.
+
+**Solution**: Use `youtubeCookie` options ([Documentation](https://distube.js.org/global.html#DisTubeOptions)).
+
+**__Note__**: **You have to sign in before get the cookie.**
+
+```js
+const client = Discord.Client()
+const DisTube = require('distube')
+client.DisTube = new DisTube(client, {
+  // You can read how to get it in the documentation
+  youtubeCookie: '<Your YouTube Cookie>'
+})
+```
+</details>
+
+<details>
+<summary><strong>Error: Cookie header used in request, but...</strong></summary>
+
+Your cookie in DisTubeOptions is not valid.
+
+If you use `document.cookie`, it cannot return some HttpOnly cookies are sent with the request.
+
+**Solution**: Read the [documentation](https://distube.js.org/global.html#DisTubeOptions) to know how to get it correctly.
+</details>
+
+<details>
+<summary><strong>Error: VOICE_CONNECTION_TIMEOUT</strong></summary>
+
+It caused by your hosting/VPS network
+
+**Solution**: If you are using free hosting, I recommend to change to the host below or use a paid service :>
+</details>
+
+<details>
+<summary><strong>Recommended Free Bot Hosting</strong></summary>
+
+My recommended free service to host a Discord Bot stably: [Idley](https://discord.gg/awn6Cqw)
+
+*Install `skick1234/opus` if you cannot install `@discordjs/opus` (Only for this host)*
+
+You don't need to install FFmpeg on this host because it's pre-installed.
+
+_Join Discord servers to gain more free resources._
+</details>
