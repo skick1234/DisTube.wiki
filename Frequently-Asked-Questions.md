@@ -17,6 +17,8 @@ npm install ffmpeg-static
 ```
 </details>
 
+***
+
 <details>
 <summary><strong>RangeError: Source is too large</strong></summary>
 
@@ -29,6 +31,8 @@ npm uninstall opusscript
 npm install @discordjs/opus
 ```
 </details>
+
+***
 
 <details>
 <summary><strong>Error: Status code: 429</strong></summary>
@@ -49,6 +53,8 @@ client.DisTube = new DisTube(client, {
 ```
 </details>
 
+***
+
 <details>
 <summary><strong>Error: Cookie header used in request, but...</strong></summary>
 
@@ -59,6 +65,8 @@ If you use `document.cookie`, it cannot return some HttpOnly cookies are sent wi
 **Solution**: Read the [documentation](https://distube.js.org/global.html#DisTubeOptions) to know how to get it correctly.
 </details>
 
+***
+
 <details>
 <summary><strong>Error: VOICE_CONNECTION_TIMEOUT</strong></summary>
 
@@ -66,6 +74,8 @@ It caused by your hosting/VPS network
 
 **Solution**: If you are using free hosting, I recommend to change to the host below or use a paid service :>
 </details>
+
+***
 
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
