@@ -4,15 +4,15 @@ Open an issue or contact [DisTube Support Server](https://discord.gg/feaDd9h) if
 <details>
 <summary><strong>FFmpeg/avconv not found</strong></summary>
 
-> Do NOT install `FFmpeg` package. Uninstall it if installed.
+> **Do NOT install `FFmpeg` package.** Uninstall it if installed.
 
 You need to install FFmpeg first.
 
-Solution 1: Install FFmpeg on Windows - Linux (Ubuntu, Mint,...)
+**Solution 1**: Install FFmpeg on: [Windows](http://blog.gregzaal.com/how-to-install-ffmpeg-on-windows/) - [Linux (Ubuntu, Mint,...)](https://www.tecmint.com/install-ffmpeg-in-linux/)
 
-Solution 2: Install `ffmpeg-static` package
+**Solution 2**: Install `ffmpeg-static` package
 
-```
+```npm
 npm install ffmpeg-static
 ```
 </details>
@@ -41,7 +41,7 @@ It caused by requesting YouTube videos too fast.
 
 **Solution**: Use `youtubeCookie` options ([Documentation](https://distube.js.org/global.html#DisTubeOptions)).
 
-**__Note__**: **You have to sign in before get the cookie.**
+**__Note__**: *You have to sign in before getting the cookie.*
 
 ```js
 const client = Discord.Client()
@@ -82,9 +82,14 @@ It caused by your hosting/VPS network
 
 My recommended free service to host a Discord Bot stably: [Idley](https://discord.gg/awn6Cqw)
 
-*Install `skick1234/opus` if you cannot install `@discordjs/opus` (Only for this host)*
+Install `skick1234/opus` if you cannot install `@discordjs/opus` *(Only for this host)*
 
 You don't need to install FFmpeg on this host because it's pre-installed.
 
 _Join Discord servers to gain more free resources._
+
+| CPU         | RAM         | Disk         | Max Bots  | Database  | Port      |
+|-------------|-------------|--------------|-----------|-----------|-----------|
+| 85% per bot | 2GB or more | 5 GB or more | 2 or more | 2 or more | 2 or more |
+
 </details>
