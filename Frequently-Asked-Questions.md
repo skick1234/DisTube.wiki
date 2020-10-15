@@ -1,4 +1,4 @@
-# DisTube Frequently Asked Questions
+## DisTube Frequently Asked Questions
 Open an issue or contact [DisTube Support Server](https://discord.gg/feaDd9h) if this doesn't help you solve your problem.
 
 <details>
