@@ -41,7 +41,10 @@ It caused by requesting YouTube videos too fast.
 
 **Solution**: Use `youtubeCookie` options ([Documentation](https://distube.js.org/global.html#DisTubeOptions)).
 
-**__Note__**: *You have to sign in before getting the cookie.*
+**__Note__**:
+- You have to sign in before getting the cookie.
+- Your bot IP might be restricted by YouTube when 429 happened.
+You have to wait for a few hours to have your bot works with added cookies
 
 ```js
 const client = Discord.Client()
