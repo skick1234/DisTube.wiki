@@ -83,7 +83,7 @@ It caused by your hosting/VPS network
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
 
-My recommended free service to host a Discord Bot stably: [Idley](https://discord.gg/awn6Cqw)
+My recommended free service to host a Discord Bot stably: [Idley](https://discord.gg/QW4v28HYuF)
 
 Install `skick1234/opus` if you cannot install `@discordjs/opus` *(Only for this host)*
 
