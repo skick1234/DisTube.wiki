@@ -17,7 +17,6 @@ npm install ffmpeg-static
 ```
 </details>
 
-***
 
 <details>
 <summary><strong>RangeError: Source is too large</strong></summary>
@@ -32,7 +31,6 @@ npm install @discordjs/opus
 ```
 </details>
 
-***
 
 <details>
 <summary><strong>Error: Status code: 429</strong></summary>
@@ -56,7 +54,6 @@ client.DisTube = new DisTube(client, {
 ```
 </details>
 
-***
 
 <details>
 <summary><strong>Error: Cookie header used in request, but...</strong></summary>
@@ -68,7 +65,6 @@ If you use `document.cookie`, it cannot return some HttpOnly cookies are sent wi
 **Solution**: Read the [documentation](https://distube.js.org/global.html#DisTubeOptions) to know how to get it correctly.
 </details>
 
-***
 
 <details>
 <summary><strong>Error: VOICE_CONNECTION_TIMEOUT</strong></summary>
@@ -78,7 +74,6 @@ It caused by your hosting/VPS network
 **Solution**: If you are using free hosting, I recommend to change to the host below or use a paid service :>
 </details>
 
-***
 
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
@@ -94,5 +89,26 @@ _Join Discord servers to gain more free resources._
 | CPU         | RAM         | Disk         | Max Bots  | Database  | Port      |
 |-------------|-------------|--------------|-----------|-----------|-----------|
 | 85% per bot | 2GB or more | 5 GB or more | 2 or more | 2 or more | 2 or more |
+
+</details>
+
+
+<details>
+<summary><strong>Budget VPS Hosting</strong> from US$0.75/GB</summary>
+
+Powerful, Scalable, VPS hosting at an extremely affordable price!
+
+ [**Order Now!**](https://billing.witherhosting.com/aff.php?aff=69)
+
+| Plan         | CPU     | RAM  | SSD    | Uplink  | Price (US$) |
+|--------------|---------|------|--------|---------|-------------|
+| Starter      | 2 vCore | 2 GB | 15 GB  | 1 Gbps  | **3.50$**   |
+| Basic        | 4 vCore | 4 GB | 32 GB  | 1 Gbps  | **6.00$**   |
+| Professional | 6 vCore | 6 GB | 64 GB  | 1 Gbps  | **8.50$**   |
+| Large        | 8 vCore | 8 GB | 100 GB | 10 Gbps | **13.5$**   |
+
+Besides, this hosing provides many other plans.
+> **Minecraft Hosting** from **US$0.75** for **1 vCore** and **1 GB RAM**.
+> **Ryzen 7 3700X @4.0/4.4 GHz VPS** from **US$2.50** for **1 vCore** and **2 GB RAM**.
 
 </details>
