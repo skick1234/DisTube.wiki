@@ -98,18 +98,19 @@ _Join Discord servers to gain more free resources._
 
 Powerful, Scalable, VPS hosting at an extremely affordable price!
 
- [**Order Now!**](https://billing.witherhosting.com/aff.php?aff=69)
+[**Order Now!**](https://billing.witherhosting.com/aff.php?aff=69)
+
+> Use code `BF2020` for **50% off** _(Expired in 2 months)_
 
 | Plan         | CPU     | RAM  | SSD    | Uplink  | Price (US$) |
 |--------------|---------|------|--------|---------|-------------|
-| Starter      | 2 vCore | 2 GB | 15 GB  | 1 Gbps  | **3.50$**   |
-| Basic        | 4 vCore | 4 GB | 32 GB  | 1 Gbps  | **6.00$**   |
-| Professional | 6 vCore | 6 GB | 64 GB  | 1 Gbps  | **8.50$**   |
-| Large        | 8 vCore | 8 GB | 100 GB | 10 Gbps | **13.5$**   |
+| Starter      | 2 vCore | 2 GB | 15 GB  | 1 Gbps  | **~~3.50$~~ $1.75** |
+| Basic        | 4 vCore | 4 GB | 32 GB  | 1 Gbps  | **~~6.00$~~ $3.00** |
+| Professional | 6 vCore | 6 GB | 64 GB  | 1 Gbps  | **~~8.50$~~ $4.25** |
+| Large        | 8 vCore | 8 GB | 100 GB | 10 Gbps | **~~13.5$~~ $6.75** |
 
 Besides, this hosing provides many other plans.
-> **Minecraft Hosting** from **US$0.75** for **1 vCore** and **1 GB RAM**.
->
->**Ryzen 7 3700X @4.0/4.4 GHz VPS** from **US$2.50** for **1 vCore** and **2 GB RAM**.
+* **Minecraft Hosting** from **US.75** for **1 vCore** and **1 GB RAM**.
+* **Ryzen 7 3700X @4.0/4.4 GHz VPS** from **US$2.50** for **1 vCore** and **2 GB RAM**.
 
 </details>
