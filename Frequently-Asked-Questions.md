@@ -94,7 +94,7 @@ _Join Discord servers to gain more free resources._
 
 
 <details>
-<summary><strong>Budget VPS Hosting</strong> from US$0.75/GB</summary>
+<summary><strong>Budget VPS Hosting</strong></summary>
 
 Powerful, Scalable, VPS hosting at an extremely affordable price!
 
@@ -109,6 +109,7 @@ Powerful, Scalable, VPS hosting at an extremely affordable price!
 
 Besides, this hosing provides many other plans.
 > **Minecraft Hosting** from **US$0.75** for **1 vCore** and **1 GB RAM**.
-> **Ryzen 7 3700X @4.0/4.4 GHz VPS** from **US$2.50** for **1 vCore** and **2 GB RAM**.
+>
+>**Ryzen 7 3700X @4.0/4.4 GHz VPS** from **US$2.50** for **1 vCore** and **2 GB RAM**.
 
 </details>
