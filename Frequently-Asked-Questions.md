@@ -100,7 +100,7 @@ Powerful, Scalable, VPS hosting at an extremely affordable price!
 
 [**Order Now!**](https://billing.witherhosting.com/aff.php?aff=69)
 
-> Use code `BF2020` for **50% off** _(Expired in 2 months)_
+> Use code `BF2020` for **50% off** _(Expired in 27/1/2021)_
 
 | Plan         | CPU     | RAM  | SSD    | Uplink  | Price (US$) |
 |--------------|---------|------|--------|---------|-------------|
