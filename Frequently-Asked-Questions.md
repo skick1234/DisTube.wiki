@@ -78,11 +78,9 @@ It caused by your hosting/VPS network
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
 
-My recommended free service to host a Discord Bot stably: [Idley](https://discord.gg/QW4v28HYuF)
+My recommended free service to host a Discord Bot stably: [Join now!](https://discord.gg/QW4v28HYuF)
 
-Install `skick1234/opus` if you cannot install `@discordjs/opus` *(Only for this host)*
-
-You don't need to install FFmpeg on this host because it's pre-installed.
+*You don't need to install FFmpeg on this host because it's pre-installed.*
 
 _Join Discord servers to gain more free resources._
 
