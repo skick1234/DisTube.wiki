@@ -86,9 +86,9 @@ You don't need to install FFmpeg on this host because it's pre-installed.
 
 _Join Discord servers to gain more free resources._
 
-| CPU         | RAM         | Disk         | Max Bots  | Database  | Port      |
-|-------------|-------------|--------------|-----------|-----------|-----------|
-| 85% per bot | 2GB or more | 5 GB or more | 2 or more | 2 or more | 2 or more |
+| CPU      | RAM   | Disk    | Database | Port |
+|----------|-------|---------|----------|------|
+| 1+ vCore | 3+ GB | 7.5+ GB | 6+       | 2+   |
 
 </details>
 
@@ -100,14 +100,14 @@ Powerful, Scalable, VPS hosting at an extremely affordable price!
 
 [**Order Now!**](https://billing.witherhosting.com/aff.php?aff=69)
 
-> Use code `BF2020` for **50% off** _(Expired in 27/1/2021)_
+> Use code `CountDownToChristmas` to receive **40% off** for 3 months.
 
 | Plan         | CPU     | RAM  | SSD    | Uplink  | Price (US$) |
 |--------------|---------|------|--------|---------|-------------|
-| Starter      | 2 vCore | 2 GB | 15 GB  | 1 Gbps  | **~~3.50$~~ $1.75** |
-| Basic        | 4 vCore | 4 GB | 32 GB  | 1 Gbps  | **~~6.00$~~ $3.00** |
-| Professional | 6 vCore | 6 GB | 64 GB  | 1 Gbps  | **~~8.50$~~ $4.25** |
-| Large        | 8 vCore | 8 GB | 100 GB | 10 Gbps | **~~13.5$~~ $6.75** |
+| Starter      | 2 vCore | 2 GB | 15 GB  | 1 Gbps  | **3.50$**   |
+| Basic        | 4 vCore | 4 GB | 32 GB  | 1 Gbps  | **6.00$**   |
+| Professional | 6 vCore | 6 GB | 64 GB  | 1 Gbps  | **8.50$**   |
+| Large        | 8 vCore | 8 GB | 100 GB | 10 Gbps | **13.5$**   |
 
 Besides, this hosing provides many other plans.
 * **Minecraft Hosting** from **US.75** for **1 vCore** and **1 GB RAM**.
