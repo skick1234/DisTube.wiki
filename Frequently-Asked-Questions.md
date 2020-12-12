@@ -78,7 +78,7 @@ It caused by your hosting/VPS network
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
 
-My recommended free service to host a Discord Bot stably: [Join now!](https://discord.gg/QW4v28HYuF)
+My recommended free service to host a Discord Bot stably: [Join now!](https://skick.xyz/free-vps)
 
 *You don't need to install FFmpeg on this host because it's pre-installed.*
 
