@@ -1,34 +1,51 @@
 ## DisTube Frequently Asked Questions
 Open an issue or contact [DisTube Support Server](https://discord.gg/feaDd9h) if this doesn't help you solve your problem.
 
+<!---
+<details>
+<summary><strong>TITLE</strong></summary>
+
+DESCRIPTION
+
+</details>
+--->
+
 <details>
 <summary><strong>FFmpeg/avconv not found</strong></summary>
 
 > **Do NOT install `FFmpeg` package.** Uninstall it if installed.
 
-You need to install FFmpeg first.
-
-**Solution 1**: Install FFmpeg on: [Windows](http://blog.gregzaal.com/how-to-install-ffmpeg-on-windows/) - [Linux (Ubuntu, Mint,...)](https://www.tecmint.com/install-ffmpeg-in-linux/)
-
+You need to install FFmpeg first.\
+**Solution 1**: Install FFmpeg on: [Windows](http://blog.gregzaal.com/how-to-install-ffmpeg-on-windows/) - [Linux (Ubuntu, Mint,...)](https://www.tecmint.com/install-ffmpeg-in-linux)\
 **Solution 2**: Install `ffmpeg-static` package
-
 ```npm
 npm install ffmpeg-static
 ```
 </details>
 
+<details>
+<summary><strong>Error: write EPIPE</strong></summary>
+
+This is due to `ffmpeg-static` is not stable.\
+**Solution:** Uninstall `ffmpeg-static` and install FFmpeg with the **Solution 1** above
+```sh
+npm uninstall ffmpeg-static
+```
+
+</details>
 
 <details>
-<summary><strong>RangeError: Source is too large</strong></summary>
+<summary><strong>Error: Cannot find module '@discordjs/opus'<br/>
+RangeError: Source is too large<br/>
+RangeError: offset is out of bounds</strong></summary>
 
-It caused by using `opusscript` package.
-
-**Solution**: Uninstall it and install `@discordjs/opus` package.
-
+**Solution**: Install `@discordjs/opus` package.\
+Uninstall `node-opus`, `opusscript` if installed
 ```
-npm uninstall opusscript
+npm uninstall opusscript node-opus
 npm install @discordjs/opus
 ```
+
 </details>
 
 
@@ -37,11 +54,10 @@ npm install @discordjs/opus
 
 It caused by requesting YouTube videos too fast.
 
-**Solution**: Use `youtubeCookie` options ([Documentation](https://distube.js.org/global.html#DisTubeOptions)).
-
+**Solution**: Use `youtubeCookie` options ([Documentation](https://distube.js.org/global.html#DisTubeOptions)).\
 **__Note__**:
 - You have to sign in before getting the cookie.
-- Your bot IP might be restricted by YouTube when 429 happened.
+- Your bot IP might be restricted by YouTube when 429 happened.\
 You have to wait for a few hours to have your bot works with added cookies
 
 ```js
@@ -58,8 +74,7 @@ client.DisTube = new DisTube(client, {
 <details>
 <summary><strong>Error: Cookie header used in request, but...</strong></summary>
 
-Your cookie in DisTubeOptions is not valid.
-
+Your cookie in DisTubeOptions is not valid.\
 If you use `document.cookie`, it cannot return some HttpOnly cookies are sent with the request.
 
 **Solution**: Read the [documentation](https://distube.js.org/global.html#DisTubeOptions) to know how to get it correctly.
@@ -74,6 +89,15 @@ It caused by your hosting/VPS network
 **Solution**: If you are using free hosting, I recommend to change to the host below or use a paid service :>
 </details>
 
+<details>
+<summary><strong>My bot plays a random song after finishing all the queue<br/>
+How to turn off autoplay, change queue's default properties</strong></summary>
+
+Autoplay is on by default.\
+To change the queue's default setting, use [initQueue](https://distube.js.org/#/docs/DisTube/v2/class/DisTube?scrollTo=e-initQueue) event.\
+To turn it on/off by a command, use [toggleAutoplay()](https://distube.js.org/#/docs/DisTube/v2/class/DisTube?scrollTo=toggleAutoplay).
+
+</details>
 
 <details>
 <summary><strong>Recommended Free Bot Hosting</strong></summary>
