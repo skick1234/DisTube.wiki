@@ -1,3 +1,4 @@
 [Documentation](https://distube.js.org) -
-[FAQ](https://github.com/skick1234/DisTube/wiki/Frequently-Asked-Questions) -
-[Support Server](https://discord.gg/feaDd9h)
+[Guide](https://distube.js.org/guide) -
+[FAQ](https://discord.gg/feaDd9h) -
+[Discord Support Server](https://discord.gg/feaDd9h)
