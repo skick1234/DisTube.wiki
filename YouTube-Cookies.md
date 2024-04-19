@@ -32,6 +32,7 @@ const distube = new DisTube({
     {
       domain: ".youtube.com",
       ...
+    }
   ],
 });
 ```
