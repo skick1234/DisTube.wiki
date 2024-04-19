@@ -29,7 +29,9 @@ const distube = new DisTube({
       session: false,
       value: "---xxx---",
     },
-    "...",
+    {
+      domain: ".youtube.com",
+      ...
   ],
 });
 ```
