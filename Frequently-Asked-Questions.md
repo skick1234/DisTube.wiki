@@ -88,7 +88,7 @@ npm install @discordjs/opus
 
 **Solution**:
 
-- Use youtubeCookie option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie)).
+- Use youtubeCookie option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
 
 > You have to sign in before getting the cookie.
 > And you may have to wait for YouTube to unblock your IP after getting this error.
