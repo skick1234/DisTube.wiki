@@ -1,3 +1,46 @@
+# Updating from v4 to v5
+
+## DisTube
+
+DisTube doesn't support any music sources anymore. You have to use plugins to support them.
+
+### DisTubeOptions
+
+Removed `streamType`, `youtubeCookie`, `ytdlOptions`, `searchSongs`, `directLink`, `leaveOnStop`, `leaveOnEmpty` and `leaveOnFinish` options.
+
+- `leaveOnEmpty`: Check [Handling Discord.js Events](https://github.com/skick1234/DisTube/wiki/Handling-Discord.js-Events)
+- `leaveOnStop`: Add `queue.voice.leave()` at the end of `queue.stop()`
+- `leaveOnFinish`: Add `queue.voice.leave()` in the `finish` event
+- `directLink`: Use `@distube/direct-link` plugin
+- `youtubeCookie` and `ytdlOptions`: Check the `@distube/youtube` plugin options
+
+### Error event
+
+- `error` event arguments changed. Check the API docs for details.
+
+```diff
+- distube.on('error', (channel, e) => {
+-   if (channel) channel.send(`An error encountered: ${e}`)
+-   else console.error(e)
+-})
++ distube.on('error', (e, channel, song) => {
++		channel.send(`An error encountered: ${e}`);
++ })
+```
+
+## Song
+
+- Use `Song#stream` in favor of `Song#streamURL`
+- Rename `Song#age_restricted` to `Song#ageRestricted`
+- Remove `Song#chapters`
+```diff
+- const streamURL = song.streamURL
++ const streamURL = song.stream.playFromSource ? song.stream.url : song.stream.song.stream.url
+- const ageRestricted = song.age_restricted
++ const ageRestricted = song.ageRestricted
+```
+
+
 # Updating from v3 to v4
 
 ## Before you start
@@ -19,33 +62,33 @@ The built-in `youtube-dl` plugin is removed for more convenient updating in the 
 
 ### DisTube#play
 
--   `DisTube#play` no longer supports `Message` as its parameter, requiring `BaseGuildVoiceChannel` instead (same as v3 `DisTube#playVoiceChannel`). This also has an `options` parameter for providing optional arguments.
+- `DisTube#play` no longer supports `Message` as its parameter, requiring `BaseGuildVoiceChannel` instead (same as v3 `DisTube#playVoiceChannel`). This also has an `options` parameter for providing optional arguments.
 
 ```diff
 - distube.play(message, ...)
 + distube.play(message.member.voice.channel, ..., { message, member: message.member })
 ```
 
--   `options.position` has been added for customize added song/playlist position. That why `options.unshift` no longer exists on this version.
+- `options.position` has been added for customize added song/playlist position. That why `options.unshift` no longer exists on this version.
 
 ```diff
 - distube.play(..., { unshift: true })
 + distube.play(..., { position: 1 })
 ```
 
--   Now this method throw an error if DisTube cannot play the input song instead of emitting to the `error` event.
+- Now this method throw an error if DisTube cannot play the input song instead of emitting to the `error` event.
 
 ```js
 distube.play().catch(err => {
-	message.reply(err);
+  message.reply(err);
 });
 // Or
 async function play() {
-	try {
-		await distube.play();
-	} catch (err) {
-		message.reply(err);
-	}
+  try {
+    await distube.play();
+  } catch (err) {
+    message.reply(err);
+  }
 }
 ```
 
@@ -77,22 +120,22 @@ const songs = ["https://www.youtube.com/watch?v=xxx", "https://www.youtube.com/w
 
 ### Queue#setFilter
 
--   `Queue#setFilter` has been removed. You can use `Queue#filters` instead.
+- `Queue#setFilter` has been removed. You can use `Queue#filters` instead.
 
 ### Queue#filters
 
--   `Queue#filters` is now `FilterManager`, which is more flexible and support custom filters.
+- `Queue#filters` is now `FilterManager`, which is more flexible and support custom filters.
 
 ```js
-queue.filters.add('a-filter');
+queue.filters.add("a-filter");
 // filters: ["a-filter"]
-queue.filters.add(['another-filter', 'a-third-filter']);
+queue.filters.add(["another-filter", "a-third-filter"]);
 // filters: ["a-filter", "another-filter", "a-third-filter"]
-queue.filters.add(['a-third-filter']);
+queue.filters.add(["a-third-filter"]);
 // filters: ["a-filter", "another-filter", "a-third-filter"]
-queue.filters.remove(['a-filter', 'a-third-filter']);
+queue.filters.remove(["a-filter", "a-third-filter"]);
 // filters: ["another-filter"]
-queue.filters.set(['1', '2', '3']);
+queue.filters.set(["1", "2", "3"]);
 // filters: ["1", "2", "3"]
 queue.filters.clear();
 // filters: []
@@ -169,11 +212,10 @@ v3 doesn't emit `Message` parameter anymore. 100% events are changed. You can ch
 According to the above example, you will think it's make your code longer. But no, if you use the same template with your `playList` and `playSong` event, this will help you reduce some duplication code.
 
 ```js
-distube.on('playSong', (queue, song) => {
-	let msg = `Playing \`${song.name}\` - \`${song.formattedDuration}\``;
-	if (song.playlist)
-		msg = `Playlist: ${song.playlist.name}\n${msg}`;
-	queue.textChannel.send(msg);
+distube.on("playSong", (queue, song) => {
+  let msg = `Playing \`${song.name}\` - \`${song.formattedDuration}\``;
+  if (song.playlist) msg = `Playlist: ${song.playlist.name}\n${msg}`;
+  queue.textChannel.send(msg);
 });
 ```
 
@@ -181,12 +223,12 @@ distube.on('playSong', (queue, song) => {
 
 New events on v3:
 
--   [deleteQueue](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-deleteQueue)
--   [disconnect](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-disconnect)
--   [finishSong](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-finishSong)
--   [searchDone](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchDone)
--   [searchInvalidAnswer](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchInvalidAnswer)
--   [searchNoResult](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchNoResult)
+- [deleteQueue](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-deleteQueue)
+- [disconnect](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-disconnect)
+- [finishSong](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-finishSong)
+- [searchDone](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchDone)
+- [searchInvalidAnswer](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchInvalidAnswer)
+- [searchNoResult](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=e-searchNoResult)
 
 Click above links and read the docs for more information.
 
@@ -196,9 +238,9 @@ Click above links and read the docs for more information.
 
 #### Removed methods
 
--   `DisTube#playSkip` is removed in favor of `DisTube#play` with skip parameter
--   `DisTube#runAutoplay` is removed in favor of `DisTube#addRelatedSong`
--   `DisTube#isPlaying`, `DisTube#isPaused` is removed
+- `DisTube#playSkip` is removed in favor of `DisTube#play` with skip parameter
+- `DisTube#runAutoplay` is removed in favor of `DisTube#addRelatedSong`
+- `DisTube#isPlaying`, `DisTube#isPaused` is removed
 
 #### DisTube#play
 
@@ -225,11 +267,11 @@ Click above links and read the docs for more information.
 
 ```js
 // No filter applied
-distube.setFilter(message, '3d');
+distube.setFilter(message, "3d");
 // Applied filters: 3d
-distube.setFilter(message, ['3d', 'bassboost', 'vaporwave']);
+distube.setFilter(message, ["3d", "bassboost", "vaporwave"]);
 // Applied filters: bassboost, vaporwave
-distube.setFilter(message, ['3d', 'bassboost', 'vaporwave'], true);
+distube.setFilter(message, ["3d", "bassboost", "vaporwave"], true);
 // Applied filters: 3d, bassboost, vaporwave
 distube.setFilter(message, false);
 // No filter applied
@@ -240,10 +282,10 @@ distube.setFilter(message, false);
 Add `options` parameter to change limit, type and restricted mode of the results
 
 ```js
-distube.search('A query', {
-	limit: 10,
-	type: 'video',
-	safeSearch: false,
+distube.search("A query", {
+  limit: 10,
+  type: "video",
+  safeSearch: false,
 });
 ```
 
@@ -251,9 +293,9 @@ distube.search('A query', {
 
 New methods on v3:
 
--   [playVoiceChannel](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=playVoiceChannel)
--   [addRelatedSong](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=addRelatedSong)
--   [previous](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=previous)
+- [playVoiceChannel](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=playVoiceChannel)
+- [addRelatedSong](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=addRelatedSong)
+- [previous](https://distube.js.org/#/docs/DisTube/v3/class/DisTube?scrollTo=previous)
 
 Click above links and read the docs for more information.
 
