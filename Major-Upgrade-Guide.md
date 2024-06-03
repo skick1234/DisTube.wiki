@@ -24,7 +24,7 @@ Removed `streamType`, `youtubeCookie`, `ytdlOptions`, `searchSongs`, `directLink
 -   else console.error(e)
 -})
 + distube.on('error', (e, channel, song) => {
-+		channel.send(`An error encountered: ${e}`);
++   channel.send(`An error encountered: ${e}`);
 + })
 ```
 
@@ -33,13 +33,13 @@ Removed `streamType`, `youtubeCookie`, `ytdlOptions`, `searchSongs`, `directLink
 - Use `Song#stream` in favor of `Song#streamURL`
 - Rename `Song#age_restricted` to `Song#ageRestricted`
 - Remove `Song#chapters`
+
 ```diff
 - const streamURL = song.streamURL
 + const streamURL = song.stream.playFromSource ? song.stream.url : song.stream.song.stream.url
 - const ageRestricted = song.age_restricted
 + const ageRestricted = song.ageRestricted
 ```
-
 
 # Updating from v3 to v4
 
