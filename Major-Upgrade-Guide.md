@@ -41,6 +41,10 @@ Removed `streamType`, `youtubeCookie`, `ytdlOptions`, `searchSongs`, `directLink
 + const ageRestricted = song.ageRestricted
 ```
 
+On v5, `Song` info is not represented the `Song` will be streamed to the voice channel if `Song#playFromSource` is `false`
+
+Example: `s` is a Spotify `Song`, `s.source` is `spotify`, `s.playFromSource` is `false`. When the song plays, `s.stream.song` will be a streamable `Song` searched with an `ExtractorPlugin`. And DisTube will play the `s.stream.song` instead of `s`
+
 # Updating from v3 to v4
 
 ## Before you start
