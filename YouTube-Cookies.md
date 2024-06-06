@@ -11,12 +11,14 @@
 - Click on the extension icon and click "Export".
 - Copy the content of the exported file and paste it into your code.
 
-```js
-const { DisTube } = require("distube");
+```ts
+import { DisTube } from "distube";
+import { YouTubePlugin } from "@distube/youtube";
 
 const distube = new DisTube({
   "...",
-  plugins: [new YouTubePlugin({ youtubeCookie: [
+  plugins: [
+    new YouTubePlugin({ youtubeCookie: [
     {
       domain: ".youtube.com",
       expirationDate: 1234567890,
@@ -33,8 +35,7 @@ const distube = new DisTube({
       domain: ".youtube.com",
       ...
     }
-  ] }
-  )
+  ]})
 });
 ```
 
