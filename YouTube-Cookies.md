@@ -17,8 +17,7 @@ import { YouTubePlugin } from "@distube/youtube";
 
 const distube = new DisTube({
   "...",
-  plugins: [
-    new YouTubePlugin({ youtubeCookie: [
+  plugins: [ new YouTubePlugin({ youtubeCookie: [
     {
       domain: ".youtube.com",
       expirationDate: 1234567890,
