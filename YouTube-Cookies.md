@@ -16,7 +16,7 @@ const { DisTube } = require("distube");
 
 const distube = new DisTube({
   "...",
-  youtubeCookie: [
+  plugins: [new YouTubePlugin({ youtubeCookie: [
     {
       domain: ".youtube.com",
       expirationDate: 1234567890,
@@ -33,7 +33,8 @@ const distube = new DisTube({
       domain: ".youtube.com",
       ...
     }
-  ],
+  ] }
+  )
 });
 ```
 
