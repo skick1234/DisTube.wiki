@@ -16,25 +16,28 @@ import { DisTube } from "distube";
 import { YouTubePlugin } from "@distube/youtube";
 
 const distube = new DisTube({
-  "...",
-  plugins: [ new YouTubePlugin({ youtubeCookie: [
-    {
-      domain: ".youtube.com",
-      expirationDate: 1234567890,
-      hostOnly: false,
-      httpOnly: true,
-      name: "LOGIN_INFO",
-      path: "/",
-      sameSite: "no_restriction",
-      secure: true,
-      session: false,
-      value: "---xxx---",
-    },
-    {
-      domain: ".youtube.com",
-      ...
-    }
-  ]})
+  plugins: [
+    new YouTubePlugin({
+      youtubeCookie: [
+        {
+          domain: ".youtube.com",
+          expirationDate: 1234567890,
+          hostOnly: false,
+          httpOnly: true,
+          name: "XXX",
+          path: "/",
+          sameSite: "no_restriction",
+          secure: true,
+          session: false,
+          value: "---xxx---",
+        },
+        {
+          domain: ".youtube.com",
+          "...": "...",
+        },
+      ],
+    }),
+  ],
 });
 ```
 
@@ -45,7 +48,6 @@ const { DisTube } = require("distube");
 const fs = require("fs");
 
 const distube = new DisTube({
-  "...",
-  youtubeCookie: JSON.parse(fs.readFileSync("cookies.json")),
+  plugins: [new YouTubePlugin({ youtubeCookie: JSON.parse(fs.readFileSync("cookies.json")) })],
 });
 ```
