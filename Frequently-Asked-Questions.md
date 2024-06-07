@@ -85,20 +85,27 @@ You can retry if this function throws the above error.
 # YouTubePlugin
 
 ## 1. Error: Status code: 429 | 403
-
 ### Reason
 - It is caused by requesting YouTube videos too fast.
 
 ### Solution
-- Use youtubeCookie option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
-
+- Use `youtubeCookie` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).\
 > You have to sign in before getting the cookie.
 > You may have to wait for YouTube to unblock your IP after getting this error.
 
-## 2. Sign in to confirm your age
+## 3. Sign in to confirm you're not a bot
+### Reason
+- You are literally a Discord bot
 
+### Solution
+- Use `youtubeCookie` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
+> You have to sign in before getting the cookie.
+
+## 2. Sign in to confirm your age
 ### Reason
 - Playing YouTube age-restricted videos
 
 ### Solution
-- Use youtubeCookie option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie)) from an account can play age-restricted videos
+- Use `youtubeCookie` option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie))
+> You have to sign in before getting the cookie.
+> Your account information must be at least 18 years old.
