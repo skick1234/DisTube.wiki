@@ -93,7 +93,7 @@ You can retry if this function throws the above error.
 > You have to sign in before getting the cookie.
 > You may have to wait for YouTube to unblock your IP after getting this error.
 
-## 3. Sign in to confirm you're not a bot
+## 2. Sign in to confirm you're not a bot
 ### Reason
 - You are literally a Discord bot
 
@@ -101,7 +101,7 @@ You can retry if this function throws the above error.
 - Use `youtubeCookie` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
 > You have to sign in before getting the cookie.
 
-## 2. Sign in to confirm your age
+## 3. Sign in to confirm your age
 ### Reason
 - Playing YouTube age-restricted videos
 
