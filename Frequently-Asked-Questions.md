@@ -48,7 +48,7 @@ import { Events } from "distube";
 distube.on(Events.FFMPEG_DEBUG, console.log)
 ```
 
-## 4.1 Error: Cannot find module '@discordjs/opus'<br/>4.2RangeError: Source is too large<br/>4.3RangeError: offset is out of bounds
+## 4.1 Error: Cannot find module '@discordjs/opus'<br/>4.2 RangeError: Source is too large<br/>4.3 RangeError: offset is out of bounds
 
 ### Reason
 - `@discordjs/opus` package is not installed, or you installed `node-opus` or `opusscript` package (which is not stable)
@@ -73,7 +73,7 @@ You can retry if this function throws the above error.
 
 2. Use a better network service (like the above VPS)
 
-## 6.1 My bot plays a random song after finishing all the queue<br/>6.2 How to turn off autoplay<br/>6.3How to change queue's default properties
+## 6.1 My bot plays a random song after finishing all the queue<br/>6.2 How to turn off autoplay<br/>6.3 How to change queue's default properties
 
 ### Reason
 - Autoplay is on by default.
