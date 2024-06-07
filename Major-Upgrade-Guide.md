@@ -14,6 +14,24 @@ Removed `streamType`, `youtubeCookie`, `ytdlOptions`, `searchSongs`, `directLink
 - `directLink`: Use `@distube/direct-link` plugin
 - `youtubeCookie` and `ytdlOptions`: Check the `@distube/youtube` plugin options
 
+### DisTube#search
+
+DisTube#search was removed since it doesn't support YouTube anymore, you can use `YouTubePlugin#search` or `SoundCloudPlugin#search`,... instead.\
+Please check the plugin docs for more information.
+
+```ts
+import { YouTubePlugin } from "@distube/youtube"
+import { DisTube } from "distube"
+
+const ytPlugin = new YouTubePlugin(...);
+const distube = new DisTube({
+    plugins: [ytPlugin],
+    ...
+})
+
+ytPlugin.search(query, { type: "video", limit: 5, safeSearch: true }).then(console.log)
+```
+
 ### Error event
 
 - `error` event arguments changed. Check the API docs for details.
