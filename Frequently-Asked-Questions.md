@@ -115,7 +115,7 @@ You can retry if this function throws the above error.
 - You are request to github to many times (maybe due to restart your). YouTubePlugin deps check their versions with github api so it can be ratelimited
 
 ### Solution
-Disable check for updates temporary with their env variables
+- Disable check for updates temporary with their env variables
 ```ts
 process.env.YTSR_NO_UPDATE = 1
 process.env.YTDL_NO_UPDATE = 1
