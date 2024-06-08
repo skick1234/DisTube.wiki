@@ -6,10 +6,9 @@ There are a few ways to handle discord.js events
 import { isVoiceChannelEmpty } from "distube";
 client.on("voiceStateUpdate", oldState => {
   if (!oldState?.channel) return;
-  const queue = this.queues.get(oldState);
-  if (!queue) return;
-  if (isVoiceChannelEmpty(oldState)) {
-    queue.stop();
+  const voice = this.voices.get(oldState);
+  if (voice && isVoiceChannelEmpty(oldState)) {
+    voice.leave();
   }
 });
 ```
