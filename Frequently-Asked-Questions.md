@@ -84,7 +84,7 @@ You can retry if this function throws the above error.
 
 # YouTubePlugin
 
-## 1. Error: Status code: 429 | 403
+## 1. Error: Status code: 429
 ### Reason
 - It is caused by requesting YouTube videos too fast.
 
@@ -93,7 +93,7 @@ You can retry if this function throws the above error.
 > You have to sign in before getting the cookie.
 > You may have to wait for YouTube to unblock your IP after getting this error.
 
-## 2. Sign in to confirm you're not a bot
+## 2.1 Sign in to confirm you're not a bot<br/>2.2 Get the best YouTube experience
 ### Reason
 - You are literally a Discord bot
 
@@ -109,3 +109,14 @@ You can retry if this function throws the above error.
 - Use `youtubeCookie` option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie))
 > You have to sign in before getting the cookie.
 > Your account information must be at least 18 years old.
+
+## 4. Error checking for updates: Status code 403
+### Reason
+- You are request to github to many times (maybe due to restart your). YouTubePlugin deps check their versions with github api so it can be ratelimited
+
+### Solution
+Disable check for updates temporary with their env variables
+```ts
+process.env.YTSR_NO_UPDATE = 1
+process.env.YTDL_NO_UPDATE = 1
+```
