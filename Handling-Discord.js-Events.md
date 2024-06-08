@@ -7,6 +7,7 @@ import { isVoiceChannelEmpty } from "distube";
 client.on("voiceStateUpdate", oldState => {
   if (!oldState?.channel) return;
   const queue = this.queues.get(oldState);
+  if (!queue) return;
   if (isVoiceChannelEmpty(oldState)) {
     queue.stop();
   }
@@ -20,6 +21,7 @@ import { isVoiceChannelEmpty } from "distube";
 client.on("voiceStateUpdate", oldState => {
   if (!oldState?.channel) return;
   const queue = this.queues.get(oldState);
+  if (!queue) return;
   if (isVoiceChannelEmpty(oldState)) {
     queue.pause();
   } else if (queue.paused) {
