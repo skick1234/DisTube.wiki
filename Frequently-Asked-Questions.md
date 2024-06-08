@@ -5,7 +5,7 @@
 Blazingly fast, reliable VMs in 16 global locations at an extremely affordable price!
 
 > Available locations: 🇺🇸 🇳🇱 🇸🇪 🇦🇹 🇳🇴 🇬🇧 🇨🇭 🇭🇰 🇸🇬 🇯🇵 🇦🇺\
-> Official DisTube Bot is hosted on this provider in Los Angeles 🇺🇸
+> Premium DisTube Bots are hosted on this provider in Chicago 🇺🇸
 ​
 ### [Order Now!](https://skick.xyz/vps)
 
