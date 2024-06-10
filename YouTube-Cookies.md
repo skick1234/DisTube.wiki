@@ -48,6 +48,6 @@ const { DisTube } = require("distube");
 const fs = require("fs");
 
 const distube = new DisTube({
-  plugins: [new YouTubePlugin({ youtubeCookie: JSON.parse(fs.readFileSync("cookies.json")) })],
+  plugins: [new YouTubePlugin({ cookies: JSON.parse(fs.readFileSync("cookies.json")) })],
 });
 ```
