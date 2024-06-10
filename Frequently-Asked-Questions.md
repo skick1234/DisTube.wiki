@@ -89,7 +89,7 @@ You can retry if this function throws the above error.
 - It is caused by requesting YouTube videos too fast.
 
 ### Solution
-- Use `youtubeCookie` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).\
+- Use `cookies` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).\
 > You have to sign in before getting the cookie.
 > You may have to wait for YouTube to unblock your IP after getting this error.
 
@@ -98,7 +98,7 @@ You can retry if this function throws the above error.
 - You are literally a Discord bot
 
 ### Solution
-- Use `youtubeCookie` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
+- Use `cookies` option ([Guide](https://github.com/skick1234/DisTube/wiki/YouTube-Cookies)).
 > You have to sign in before getting the cookie.
 
 ## 3. Sign in to confirm your age
@@ -106,16 +106,16 @@ You can retry if this function throws the above error.
 - Playing YouTube age-restricted videos
 
 ### Solution
-- Use `youtubeCookie` option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie))
+- Use `cookies` option ([Guide](https://distube.js.org/#/docs/DisTube/main/general/cookie))
 > You have to sign in before getting the cookie.
 > Your account information must be at least 18 years old.
 
 ## 4. Error checking for updates: Status code 403
 ### Reason
-- You are request to github to many times (maybe due to restart your). YouTubePlugin deps check their versions with github api so it can be ratelimited
+- You are requested to github to many times (maybe due to restarting your bot). YouTubePlugin deps check their versions with github api so it can be rate-limited
 
 ### Solution
-- Disable check for updates temporary with their env variables
+- Disable check for updates temporarily with their env variables
 ```ts
 process.env.YTSR_NO_UPDATE = 1
 process.env.YTDL_NO_UPDATE = 1
