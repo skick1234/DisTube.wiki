@@ -63,6 +63,8 @@ On v5, `Song` info is not represented the `Song` will be streamed to the voice c
 
 Example: `s` is a Spotify `Song`, `s.source` is `spotify`, `s.playFromSource` is `false`. When the song plays, `s.stream.song` will be a streamable `Song` searched with an `ExtractorPlugin`. And DisTube will play the `s.stream.song` instead of `s`
 
+Note: `Song#stream.url` or `Song#stream.song` is only available when the song is playing.
+
 # Updating from v3 to v4
 
 ## Before you start
