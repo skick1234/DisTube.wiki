@@ -41,8 +41,8 @@ ytPlugin.search(query, { type: "video", limit: 5, safeSearch: true }).then(conso
 -   if (channel) channel.send(`An error encountered: ${e}`)
 -   else console.error(e)
 -})
-+ distube.on('error', (e, channel, song) => {
-+   channel.send(`An error encountered: ${e}`);
++ distube.on('error', (e, queue, song) => {
++   queue.textChannel.send(`An error encountered: ${e}`);
 + })
 ```
 
