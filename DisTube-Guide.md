@@ -35,7 +35,7 @@ npm install distube
 And you need to install all the [requirements](https://github.com/skick1234/DisTube#requirement) too.
 
 ```sh
-npm install @discordjs/voice @discordjs/opus sodium
+npm install @discordjs/voice @discordjs/opus sodium-native
 ```
 
 FFmpeg installation guide: [Windows](http://blog.gregzaal.com/how-to-install-ffmpeg-on-windows/) - [Linux (Ubuntu, Mint,...)](https://www.tecmint.com/install-ffmpeg-in-linux/)
